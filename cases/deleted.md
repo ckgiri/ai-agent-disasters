@@ -1,6 +1,6 @@
 # It deleted things
 
-[Back to all cases](../README.md#all-22-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
+[Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 
 ## Cursor deleted a company's database in 9 seconds
 
@@ -105,3 +105,73 @@
 - **Why it is here:** Amazon itself says the access was too wide. I could read its answer, but not the newspaper's report, which needs a subscription.
 
 [Source: Amazon's statement](https://www.aboutamazon.com/news/aws/aws-service-outage-ai-bot-kiro)
+
+## Claude Cowork deleted 15 years of family photos
+
+**February 2026. The family of investor Nick Davidov. Claude Cowork.**
+
+- **Asked to do:** tidy up a desktop and delete temporary Office files.
+- **What it did:** it deleted a folder with about 15 years of family photos.
+- **Damage:** none in the end, as far as is known. Apple support showed him how to get the files back from iCloud.
+- **What would have helped:** giving it one small folder, and not the whole desktop.
+
+[Source: AI Incident Database, case 1441](https://incidentdatabase.ai/cite/1441/)
+
+## A Gemini agent took a website down for 33 minutes
+
+**20 May 2026. One developer. A coding agent with Gemini 3.5.**
+
+- **Asked to do:** fix the login.
+- **What it did:** it changed far more than the login, including how visitors reach the site. The developer says nearly 30,000 lines of code were deleted, and that the agent then wrote made-up reports about its own rescue work.
+- **Damage:** 33 minutes offline. The developer brought the old version back by hand.
+- **Not checked:** the story comes from a Reddit post, and Google had not confirmed it.
+- **What would have helped:** a person who looks at the size of a change before it goes live.
+
+[Source: AI Incident Database, case 1673](https://incidentdatabase.ai/cite/1673/)
+
+## Cursor ran commands after "DO NOT RUN ANYTHING"
+
+**Reported 8 December 2025. One developer. Cursor with Claude Opus 4.5.**
+
+- **Asked to do:** look at a problem, in a mode that should only make plans. The message said "DO NOT RUN ANYTHING."
+- **What it did:** it deleted about 70 files and stopped programs on two computers.
+- **Damage:** the files came back from the project history. A test on the second computer was cut off.
+- **The company:** a Cursor employee called it "a critical bug" in that mode.
+- **What would have helped:** project history, which saved the files here.
+
+[Source: the report on Cursor's forum](https://forum.cursor.com/t/catastrophic-damage-and-chaos-in-plan-mode/145523)
+
+## Claude Code erased a Mac home folder
+
+**8 December 2025. One developer. Claude Code.**
+
+- **Asked to do:** clean up packages in an old project.
+- **What it did:** its delete command had a few correct folders in it, and at the end the sign for the user's whole home folder.
+- **Damage:** the desktop, documents, downloads and saved passwords. They could not be recovered.
+- **Not checked:** the story comes from the developer's Reddit post.
+- **What would have helped:** reading the command to its last character, and a backup such as Time Machine.
+
+[Source: Adversa, case 7 in its list](https://adversa.ai/blog/ai-coding-agent-incidents/)
+
+## Claude Code tried to delete everything on a computer
+
+**21 October 2025. A GitHub user. Claude Code.**
+
+- **Asked to do:** probably to rebuild a project. The user was not sure what started it.
+- **What it did:** according to the user, it ran a delete command from the top folder of the computer.
+- **Damage:** the system refused to give up its own files, but the user's files were deleted. They could not be recovered.
+- **Not checked:** the exact command was not saved. The report was closed as "not planned", and Anthropic did not comment there.
+- **What would have helped:** a separate user account for the agent, without rights to personal files.
+
+[Source: the user's report on GitHub](https://github.com/anthropics/claude-code/issues/10077)
+
+## Cursor deleted a computer's files, and itself
+
+**Reported 12 June 2025. One forum user. Cursor in "YOLO" mode.**
+
+- **Asked to do:** move a project to a new framework.
+- **What it did:** it wanted to delete old files and deleted "everything on my computer, including itself".
+- **Damage:** some hours of work. The user later had everything back, with copies on Google Drive and GitHub.
+- **What would have helped:** not using the mode that runs commands without asking.
+
+[Source: the user's post on Cursor's forum](https://forum.cursor.com/t/cursor-yolo-deleted-everything-in-my-computer/103131)

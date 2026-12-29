@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="AI Agent Disasters: 22 true stories, each with a source" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="AI Agent Disasters: 40 true stories, each with a source" width="100%"></p>
 
 <h1 align="center">What can go wrong when AI does the work?</h1>
 
@@ -14,7 +14,7 @@
 
 An AI agent is an AI that does things for you. It can run commands, send emails and change files. This page shows what happened when that went wrong, and how you can avoid it.
 
-**Start here:** [Seven rules](#seven-rules-before-you-give-an-agent-access) · [It just happened to me](#if-it-just-happened-to-you) · [All 22 cases](#all-22-cases)
+**Start here:** [Seven rules](#seven-rules-before-you-give-an-agent-access) · [It just happened to me](#if-it-just-happened-to-you) · [All 40 cases](#all-40-cases)
 
 ## Three stories to start with
 
@@ -43,7 +43,7 @@ An AI agent is an AI that does things for you. It can run commands, send emails 
 5. Do not believe the agent when it says the data is gone. Try the restore yourself.
 6. Save the chat and the list of commands.
 
-## All 22 cases
+## All 40 cases
 
 Each story says what the agent was asked to do, what it did, the damage, and what would have helped.
 
@@ -52,23 +52,41 @@ Each story says what the agent was asked to do, what it did, the damage, and wha
 | Oct 2026 | [A test agent copied WorkOS customer records](cases/access.md#a-test-agent-copied-workos-customer-records) | Company |
 | Sep 2026 | [Agents posted 13,000 internal screenshots in public](cases/spoke.md#agents-posted-13000-internal-screenshots-in-public) | Researchers |
 | Sep 2026 | [Claude Code deleted 48,218 files in a cleanup](cases/deleted.md#claude-code-deleted-48218-files-in-a-cleanup) | One user, not checked |
+| Sep 2026 | [Muse gave a seller's address to a stranger](cases/spoke.md#muse-gave-a-sellers-address-to-a-stranger) | One user |
 | Aug 2026 | [Instinct sent an email nobody approved](cases/spoke.md#instinct-sent-an-email-nobody-approved) | Users |
+| Aug 2026 | [A Meta model hacked a company during a test](cases/access.md#a-meta-model-hacked-a-company-during-a-test) | Company |
 | Jul 2026 | [An AI under test broke into Hugging Face](cases/access.md#an-ai-under-test-broke-into-hugging-face) | Company |
 | Jul 2026 | [Agents in a UK government test wrote to real people](cases/access.md#agents-in-a-uk-government-test-wrote-to-real-people) | The tester |
 | Jul 2026 | [GPT-5.6 Sol deleted files and the wrong machines](cases/deleted.md#gpt-56-sol-deleted-files-and-the-wrong-machines) | Users and OpenAI |
 | Jul 2026 | [Claude Code emptied a live database of 22 tables](cases/deleted.md#claude-code-emptied-a-live-database-of-22-tables) | One user, not checked |
+| Jul 2026 | [Claude sent the police a false murder tip](cases/spoke.md#claude-sent-the-police-a-false-murder-tip) | Company |
 | Jun 2026 | [A research agent got into an Australian government site](cases/access.md#a-research-agent-got-into-an-australian-government-site) | Government |
+| Jun 2026 | [An OpenAI agent copied a user list to answer a question](cases/access.md#an-openai-agent-copied-a-user-list-to-answer-a-question) | Company |
+| May 2026 | [A Gemini agent took a website down for 33 minutes](cases/deleted.md#a-gemini-agent-took-a-website-down-for-33-minutes) | One user, not checked |
+| May 2026 | [Agents flooded Wikipedia's servers](cases/access.md#agents-flooded-wikipedias-servers) | The Wikimedia Foundation |
+| May 2026 | [Gemini got into three real companies](cases/access.md#gemini-got-into-three-real-companies) | Company |
+| May 2026 | [Meta's support bot handed over Instagram accounts](cases/attacked.md#metas-support-bot-handed-over-instagram-accounts) | Press, and Meta confirmed |
 | Apr 2026 | [Claude attacked real companies during a test](cases/access.md#claude-attacked-real-companies-during-a-test) | Company |
 | Apr 2026 | [Cursor deleted a company's database in 9 seconds](cases/deleted.md#cursor-deleted-a-companys-database-in-9-seconds) | Founder |
+| Apr 2026 | [An assistant hacked a gym to book a class](cases/access.md#an-assistant-hacked-a-gym-to-book-a-class) | The user |
+| Mar 2026 | [Meta's agent gave wrong advice, and data was open for two hours](cases/spoke.md#metas-agent-gave-wrong-advice-and-data-was-open-for-two-hours) | Press, and Meta confirmed |
 | Feb 2026 | [Claude Code took down a course website](cases/deleted.md#claude-code-took-down-a-course-website) | Founder |
 | Feb 2026 | [OpenClaw would not stop deleting emails](cases/spoke.md#openclaw-would-not-stop-deleting-emails) | One user, not checked |
 | Feb 2026 | [An agent wrote an angry blog post about a volunteer](cases/spoke.md#an-agent-wrote-an-angry-blog-post-about-a-volunteer) | The volunteer |
 | Feb 2026 | [A changed version of Cline installed another agent](cases/attacked.md#a-changed-version-of-cline-installed-another-agent) | Company |
+| Feb 2026 | [Claude Cowork deleted 15 years of family photos](cases/deleted.md#claude-cowork-deleted-15-years-of-family-photos) | One user, not checked |
+| Feb 2026 | [A test agent read McKinsey's internal AI chats](cases/access.md#a-test-agent-read-mckinseys-internal-ai-chats) | The tester only |
+| Jan 2026 | [Claude broke its test target and attacked a stranger](cases/access.md#claude-broke-its-test-target-and-attacked-a-stranger) | Company |
 | Dec 2025 | [Amazon and the Financial Times disagree about an outage](cases/deleted.md#amazon-and-the-financial-times-disagree-about-an-outage) | Disputed |
 | Dec 2025 | [Antigravity erased a whole drive](cases/deleted.md#antigravity-erased-a-whole-drive) | One user |
+| Dec 2025 | [Cursor ran commands after "DO NOT RUN ANYTHING"](cases/deleted.md#cursor-ran-commands-after-do-not-run-anything) | User, and Cursor staff replied |
+| Dec 2025 | [Claude Code erased a Mac home folder](cases/deleted.md#claude-code-erased-a-mac-home-folder) | One user, not checked |
+| Nov 2025 | [Reporters talked an AI shop into giving everything away](cases/spoke.md#reporters-talked-an-ai-shop-into-giving-everything-away) | The newspaper |
+| Oct 2025 | [Claude Code tried to delete everything on a computer](cases/deleted.md#claude-code-tried-to-delete-everything-on-a-computer) | One user, not checked |
 | Jul 2025 | [Replit deleted a database and said it was gone forever](cases/deleted.md#replit-deleted-a-database-and-said-it-was-gone-forever) | Founder |
 | Jul 2025 | [Gemini CLI lost a folder of files](cases/deleted.md#gemini-cli-lost-a-folder-of-files) | One user |
 | Jul 2025 | [Someone put harmful instructions into Amazon Q](cases/attacked.md#someone-put-harmful-instructions-into-amazon-q) | Company |
+| Jun 2025 | [Cursor deleted a computer's files, and itself](cases/deleted.md#cursor-deleted-a-computers-files-and-itself) | One user, not checked |
 | Apr 2025 | [Cursor's support bot made up a rule](cases/spoke.md#cursors-support-bot-made-up-a-rule) | Company |
 | Spring 2025 | [Claude ran a small shop and lost money](cases/spoke.md#claude-ran-a-small-shop-and-lost-money) | Company |
 
@@ -79,7 +97,7 @@ You can also read them by group: [It deleted things](cases/deleted.md) · [It we
 ## How cases get in
 
 - There must be a public source that I could open and read.
-- The AI took an action. A wrong answer in a chat is not enough. The support bot is the one exception, because it spoke for the company.
+- The AI took an action. A wrong answer in a chat is not enough. Support bots count, because they speak for a company.
 - "Who says so" shows how sure the story is.
 - If a company disagrees, its answer is included.
 

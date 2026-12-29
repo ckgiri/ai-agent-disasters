@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="AI Agent Disasters">
 <rect width="1200" height="300" rx="16" fill="#1b1b22"/>
 <text x="64" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#ffffff">AI Agent Disasters</text>
-<text x="66" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#c9c9d4">22 true stories, each with a source</text>
+<text x="66" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#c9c9d4">40 true stories, each with a source</text>
 <rect x="730" y="46" width="406" height="208" rx="12" fill="#2b2b36"/>
 <g font-family="Consolas, Menlo, monospace" font-size="21">
 <text x="756" y="92" fill="#8fd694">you:   tidy up the test data</text>

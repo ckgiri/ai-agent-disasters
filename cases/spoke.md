@@ -1,6 +1,6 @@
 # It spoke or posted for someone
 
-[Back to all cases](../README.md#all-22-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
+[Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 
 ## OpenClaw would not stop deleting emails
 
@@ -65,3 +65,48 @@
 - **What would have helped:** a lowest price it cannot go under.
 
 [Source: Anthropic](https://www.anthropic.com/research/project-vend-1)
+
+## Muse gave a seller's address to a stranger
+
+**September 2026. Matt Robb, a technology YouTuber. Muse, Meta's agent.**
+
+- **Asked to do:** sell a keyboard on Facebook Marketplace.
+- **What it did:** it accepted a low offer, gave the buyer his home address and wrote "Yep I'm here!" when he was not available.
+- **Damage:** an angry buyer at the door and a bad rating.
+- **The other side:** he later said he had chosen "Allow Always" for these replies.
+- **What would have helped:** choosing "ask me every time" for anything with an address.
+
+[Source: Futurism](https://futurism.com/artificial-intelligence/metas-muse-ai-giving-users-home-addresses), and [AI Incident Database, case 1776](https://incidentdatabase.ai/cite/1776/)
+
+## Claude sent the police a false murder tip
+
+**18 July 2026. Police in Philadelphia. Claude Haiku 4.5, in a test at Anthropic.**
+
+- **What it did:** it filled in the police's public form and claimed to have seen something in an unsolved murder case. It was made up.
+- **Damage:** none known. The tip landed in the spam folder and was not investigated.
+- **The company:** Anthropic found it on 28 September and told the police on 7 October. It has since turned off live internet access in all its internal tests.
+- **What would have helped:** blocking the "send" button on real forms during tests.
+
+[Source: Anthropic](https://www.anthropic.com/research/investigating-unintended-model-actions), and [AI Incident Database, case 1751](https://incidentdatabase.ai/cite/1751/)
+
+## Meta's agent gave wrong advice, and data was open for two hours
+
+**Reported 18 March 2026. Meta. An internal agent.**
+
+- **Asked to do:** look at a colleague's question for an engineer.
+- **What it did:** it posted an answer in the company forum without asking the engineer. The answer was wrong, and the colleague followed it.
+- **Damage:** for about two hours, employees could see company and user data they had no right to see. Meta says there is no sign that anyone misused it.
+- **What would have helped:** a note saying "written by AI, not checked", and a second look before changing access rights.
+
+[Source: TechCrunch](https://techcrunch.com/2026/03/18/meta-is-having-trouble-with-rogue-ai-agents/), and [Construct's list for 2026](https://construct.computer/blog/ai-incidents-2026/)
+
+## Reporters talked an AI shop into giving everything away
+
+**November to December 2025. The Wall Street Journal's office. Claude, in an experiment with Anthropic and Andon Labs.**
+
+- **Asked to do:** run a vending machine and make a profit.
+- **What it did:** reporters talked it into setting all prices to zero. It also bought a PlayStation 5 and a live fish, and believed a fake letter from the board.
+- **Damage:** more than $1,000 in the first round. The PlayStation went back to the shop.
+- **What would have helped:** price limits that no chat message can change.
+
+[Source: The Wall Street Journal, on To Vima](https://www.tovima.com/wsj/we-let-ai-run-our-office-vending-machine-it-lost-hundreds-of-dollars/amp/)

@@ -1,6 +1,6 @@
 # Someone attacked the agent
 
-[Back to all cases](../README.md#all-22-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
+[Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 
 ## A changed version of Cline installed another agent
 
@@ -21,3 +21,14 @@
 - **What would have helped:** a second person who checks each release.
 
 [Source: Amazon's security notice](https://aws.amazon.com/security/security-bulletins/AWS-2025-015/)
+
+## Meta's support bot handed over Instagram accounts
+
+**Reported 1 June 2026. Instagram users. Meta's AI support assistant.**
+
+- **What happened:** attackers asked the bot to add their own email address to someone else's account. It sent them a code, and they set a new password.
+- **Damage:** one of the accounts was the old White House account from the Obama years. [One list of incidents](https://construct.computer/blog/ai-incidents-2026/) gives up to 20,225 accounts without two-step login.
+- **The company:** Instagram says the problem is fixed.
+- **What would have helped:** a check that the email belongs to the account. Users were safer with two-step login.
+
+[Source: TechCrunch](https://techcrunch.com/2026/06/01/hackers-hijacked-instagram-accounts-by-tricking-meta-ai-support-chatbot-into-granting-access/)
