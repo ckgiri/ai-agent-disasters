@@ -1,4 +1,4 @@
-# Someone attacked the agent
+# AI agents and bots that were hacked or tricked
 
 [Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 

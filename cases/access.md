@@ -1,4 +1,4 @@
-# It went into places it should not
+# AI agents that got into places they should not
 
 [Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 

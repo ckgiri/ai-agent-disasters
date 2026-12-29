@@ -1,4 +1,4 @@
-# It deleted things
+# AI agents that deleted databases, files and websites
 
 [Back to all cases](../README.md#all-40-cases) · [Seven rules](../README.md#seven-rules-before-you-give-an-agent-access)
 

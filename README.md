@@ -1,8 +1,8 @@
 <p align="center"><img src="assets/banner.svg" alt="AI Agent Disasters: 40 true stories, each with a source" width="100%"></p>
 
-<h1 align="center">What can go wrong when AI does the work?</h1>
+<h1 align="center">AI agent disasters: what goes wrong when AI does the work</h1>
 
-<p align="center">True stories of AI agents that deleted, leaked or broke things. Every one has a source.</p>
+<p align="center">40 true stories of AI agents, such as Claude Code, Cursor, Replit and Gemini CLI, that deleted, leaked or broke things.<br>Every one has a source.</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License"></a>
@@ -107,6 +107,11 @@ Last checked on 29 December 2026.
 
 - [AI Incident Database](https://incidentdatabase.ai/): a large collection of all kinds of AI incidents.
 - [Awesome Agent Failures](https://github.com/vectara/awesome-agent-failures): the technical ways in which agents fail.
+
+## More free guides
+
+- [How to save AI tokens](https://github.com/ckgiri/how-to-save-ai-tokens): 59 tips for Claude Code, Cursor and ChatGPT
+- [Turn off AI training](https://github.com/ckgiri/turn-off-ai-training): stop apps from training AI on your data
 
 ## Add a case
 
